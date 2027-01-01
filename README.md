@@ -125,4 +125,20 @@ The following functionalities were tested:
 
 ## Code0 Usage
 
-Code0 VS Code extension was used to assist
+Code0 VS Code extension was used during application development.
+
+### Activities
+
+1. **Input Validation:** Used Code0 to improve task input validation and prevent empty task submissions.
+
+2. **API Error Handling:** Used Code0 to update the `getErrorMessage()` function in `App.jsx`.
+
+3. **Error Message Improvements:** Improved messages for 400-level errors, 500-level errors, and network connection failures.
+
+### Independent Verification
+
+- Tested empty and valid task submissions.
+- Stopped the backend to verify the network error message.
+- Restarted the backend and verified that the application reconnected successfully.
+
+Code0 suggestions were reviewed and tested to verify the expected application behaviour.
