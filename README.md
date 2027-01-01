@@ -1,9 +1,11 @@
 # Task Manager – MERN Stack Application
 
 ## Project Description
+
 Task Manager is a full-stack web application developed using the MERN stack. It helps users manage daily tasks by adding, viewing, editing, deleting, and marking tasks as completed.
 
 ## Features
+
 - Add new tasks
 - View all tasks
 - Edit existing tasks
@@ -109,37 +111,47 @@ npm run dev
 
 Open the local URL displayed by Vite, usually:
 
-http://localhost:5173
+`http://localhost:5173`
 
 ## Testing
 
 The following functionalities were tested:
 
 - Adding a task
+- Viewing all tasks
 - Editing a task
 - Deleting a task
 - Marking a task as completed
+- Undoing completed tasks
 - Input validation for empty tasks
 - Checking data persistence after refreshing
 - Testing error handling when the backend is unavailable
+- Verifying backend API availability
 
 ## Code0 Usage
 
 Code0 VS Code extension was used during application development.
 
-### Activities
+### Development Activities
 
 1. **Input Validation:** Used Code0 to improve task input validation and prevent empty task submissions.
 
-2. **API Error Handling:** Used Code0 to update the `getErrorMessage()` function in `App.jsx`.
-
-3. **Error Message Improvements:** Improved messages for 400-level errors, 500-level errors, and network connection failures.
+2. **API Error Handling:** Used Code0 to improve the `getErrorMessage()` function in `App.jsx`, handling client errors, server errors, and network connection failures.
 
 ### Independent Verification
 
 - Tested empty and valid task submissions.
 - Stopped the backend to verify the network error message.
 - Restarted the backend and verified that the application reconnected successfully.
+- Tested the main task management features independently.
+
+Code0 suggestions were reviewed and tested to verify the expected application behaviour.
+
+## Known Limitations
+
+- The application currently runs locally and is not deployed online.
+- Users need to configure their own MongoDB connection string.
+- User authentication is not currently implemented.
 
 ## Future Improvements
 
