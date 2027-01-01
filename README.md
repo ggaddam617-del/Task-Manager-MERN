@@ -1,16 +1,138 @@
-# React + Vite
+# Task Manager – MERN Stack Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
+Task Manager is a full-stack web application developed using the MERN stack. It helps users manage their daily tasks by adding, viewing, editing, deleting, and marking tasks as completed.
 
-Currently, two official plugins are available:
+## Features
+- Add new tasks
+- View all tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Undo completed tasks
+- Input validation
+- Error handling
+- MongoDB data persistence
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+### Frontend
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Axios
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+TaskManager/
+├── src/
+│   ├── Components/
+│   │   ├── Header.jsx
+│   │   ├── TaskForm.jsx
+│   │   └── TaskList.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── backend/
+│   ├── models/
+│   │   └── Task.js
+│   ├── routes/
+│   │   └── TaskRoutes.js
+│   ├── server.js
+│   └── package.json
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/ggaddam617-del/Task-Manager-MERN.git
+cd Task-Manager-MERN
+```
+
+### 2. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 3. Install Backend Dependencies
+
+```bash
+cd backend
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file inside the backend folder.
+
+Add:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+```
+
+Replace the placeholder with your own MongoDB connection string.
+
+### 5. Start the Backend
+
+From the backend folder:
+
+```bash
+npm run dev
+```
+
+### 6. Start the Frontend
+
+Open another terminal in the project root folder:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed by Vite, usually:
+
+http://localhost:5173
+
+## Testing
+
+The following functionalities were tested:
+
+- Adding a task
+- Editing a task
+- Deleting a task
+- Marking a task as completed
+- Input validation for empty tasks
+- Checking data persistence after refreshing
+- Testing error handling when the backend is unavailable
+
+## Code0 Usage
+
+Code0 VS Code extension was used during development to assist with code review, input validation, and error handling improvements.
+
+The suggested changes were reviewed and tested independently to verify the application functionality.
+
+## Future Improvements
+
+- User authentication
+- Task categories and priorities
+- Due dates and reminders
+- Improved responsive design
+
+## Author
+
+Dharani Goud
