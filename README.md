@@ -161,5 +161,4 @@ Code0 suggestions were reviewed and tested to verify the expected application be
 - Improved responsive design
 
 ## Author
-
 Dharani Goud
