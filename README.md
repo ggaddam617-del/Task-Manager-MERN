@@ -1,7 +1,7 @@
 # Task Manager – MERN Stack Application
 
 ## Project Description
-Task Manager is a full-stack web application developed using the MERN stack. It helps users manage their daily tasks by adding, viewing, editing, deleting, and marking tasks as completed.
+Task Manager is a full-stack web application developed using the MERN stack. It helps users manage daily tasks by adding, viewing, editing, deleting, and marking tasks as completed.
 
 ## Features
 - Add new tasks
@@ -49,9 +49,14 @@ TaskManager/
 │   │   └── TaskRoutes.js
 │   ├── server.js
 │   └── package.json
+├── TaskManager.png
 ├── package.json
 └── README.md
 ```
+
+## Application Screenshot
+
+![Task Manager Screenshot](TaskManager.png)
 
 ## Installation and Setup
 
@@ -78,8 +83,6 @@ npm install
 ### 4. Configure Environment Variables
 
 Create a `.env` file inside the backend folder.
-
-Add:
 
 ```env
 PORT=5000
@@ -122,17 +125,4 @@ The following functionalities were tested:
 
 ## Code0 Usage
 
-Code0 VS Code extension was used during development to assist with code review, input validation, and error handling improvements.
-
-The suggested changes were reviewed and tested independently to verify the application functionality.
-
-## Future Improvements
-
-- User authentication
-- Task categories and priorities
-- Due dates and reminders
-- Improved responsive design
-
-## Author
-
-Dharani Goud
+Code0 VS Code extension was used to assist
