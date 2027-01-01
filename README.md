@@ -141,4 +141,13 @@ Code0 VS Code extension was used during application development.
 - Stopped the backend to verify the network error message.
 - Restarted the backend and verified that the application reconnected successfully.
 
-Code0 suggestions were reviewed and tested to verify the expected application behaviour.
+## Future Improvements
+
+- User authentication
+- Task categories and priorities
+- Due dates and reminders
+- Improved responsive design
+
+## Author
+
+Dharani Goud
